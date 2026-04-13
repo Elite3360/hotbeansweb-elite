@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hot Beans Web | Apply</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="page-apply">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+  <header>
+    <div class="container">
+      <nav>
+        <a class="nav-brand" href="index.html" aria-label="Hot Beans Web home">
+          <img src="assets/LOGO_WEB.png" alt="Hot Beans Web" style="height:44px;" />
+        </a>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="trainees.html">Trainees</a>
+          <a href="jobs.html">Jobs</a>
+          <a href="apply.html" class="active">Apply</a>
+          <a href="courses.html">Courses</a>
+          <button id="themeToggle" class="theme-toggle" type="button">Light Mode</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="page-hero reveal">
+      <div class="blob-bg" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="split">
+        <div class="panel">
+          <h2>Online Application</h2>
+          <p class="lead">Please complete the form below. Fields marked * are required.</p>
+        </div>
+        <div class="panel">
+          <div class="graphic"><span class="logo-mark" aria-hidden="true"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt reveal">
+      <div class="section-header">
+        <span class="eyebrow">Before you apply</span>
+        <h2>Make your application stronger</h2>
+        <p class="lead">A few quick checks that help us review you faster.</p>
+      </div>
+      <div class="card-grid stagger">
+        <div class="card"><h3>Portfolio ready</h3><p>Include 2–4 projects with live links or screenshots.</p></div>
+        <div class="card"><h3>Clear role focus</h3><p>Tell us what area you enjoy most (UI, JS, or UX).</p></div>
+        <div class="card"><h3>Updated contact</h3><p>Use an email you check daily for quick replies.</p></div>
+      </div>
+      <div class="highlights">
+        <span class="highlight">Live demo links</span>
+        <span class="highlight">GitHub repos</span>
+        <span class="highlight">Short cover note</span>
+      </div>
+      <ul class="checklist">
+        <li>Use a professional email and double‑check spelling.</li>
+        <li>Link your best 2–4 projects or screenshots.</li>
+        <li>Keep your cover letter to 4–6 short sentences.</li>
+      </ul>
+    </section>
+
+    <section class="section alt decorated reveal">
+      <div class="form-steps" aria-label="Application steps">
+        <div class="form-step"><span>1</span><p>Complete your details</p></div>
+        <div class="form-step"><span>2</span><p>Add portfolio links</p></div>
+        <div class="form-step"><span>3</span><p>Submit &amp; relax</p></div>
+      </div>
+      <p class="form-tip">Takes about 5–7 minutes to complete.</p>
+      <form id="applicationForm" novalidate>
+        <div class="form-section">
+          <p class="section-title">Personal details</p>
+          <p class="helper">Please use a contact email you check regularly.</p>
+          <div class="form-row">
+            <div>
+              <label for="fullName">Full Name *</label>
+              <input id="fullName" name="fullName" type="text" required />
+            </div>
+            <div>
+              <label for="email">Email *</label>
+              <input id="email" name="email" type="email" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div>
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" type="tel" />
+            </div>
+            <div>
+              <label for="location">Location</label>
+              <input id="location" name="location" type="text" />
+            </div>
+          </div>
+        </div>
+
+        <div class="form-section">
+          <p class="section-title">Qualifications</p>
+          <p class="helper">Tell us your highest web development qualification.</p>
+          <label for="qualification">Highest Qualification *</label>
+          <input id="qualification" name="qualification" type="text" required />
+        </div>
+
+        <div class="form-section">
+          <p class="section-title">Portfolio links</p>
+          <p class="helper">Provide evidence of your work (optional but recommended).</p>
+          <label for="portfolio">Portfolio URL</label>
+          <input id="portfolio" name="portfolio" type="url" placeholder="https://..." />
+
+          <label for="github">GitHub (optional)</label>
+          <input id="github" name="github" type="url" placeholder="https://github.com/..." />
+        </div>
+
+        <div class="form-section">
+          <p class="section-title">Documents</p>
+          <p class="helper">Upload a CV if you have one (PDF preferred).</p>
+          <label for="cv">CV upload (optional)</label>
+          <input id="cv" name="cv" type="file" accept=".pdf,.doc,.docx" />
+          <p class="file-hint">PDF/DOC/DOCX — max 5MB (demo).</p>
+        </div>
+
+        <div class="form-section">
+          <p class="section-title">Cover letter</p>
+          <p class="helper">Short summary of your skills and interest.</p>
+          <label for="coverLetter">Cover Letter</label>
+          <textarea id="coverLetter" name="coverLetter" rows="5" placeholder="Tell us about yourself"></textarea>
+        </div>
+
+        <div class="checkbox-row">
+          <input id="consent" name="consent" type="checkbox" />
+          <span>I agree to the privacy notice and confirm my details are correct.</span>
+        </div>
+
+        <div id="formErrors"></div>
+        <div class="form-actions">
+          <button class="btn" type="submit">Submit Application</button>
+          <span class="form-note">We never share your data. Demo form only.</span>
+        </div>
+      </form>
+    </section>
+
+    <section class="section reveal">
+      <div class="cta-strip">
+        <div>
+          <span class="eyebrow">Need help?</span>
+          <h3>We can review your application questions</h3>
+          <p class="lead">Email careers@hotbeansweb.com and we’ll reply within 1 working day.</p>
+        </div>
+        <a class="btn" href="mailto:careers@hotbeansweb.com">Email us</a>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="section-header">
+        <span class="eyebrow">FAQ</span>
+        <h2>Application questions</h2>
+        <p class="lead">Quick answers to help you submit with confidence.</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Do I need a portfolio to apply?</summary>
+          <p>It’s recommended. Link 2–4 projects with brief descriptions.</p>
+        </details>
+        <details>
+          <summary>Can I apply if I’m still studying?</summary>
+          <p>Yes. We accept applicants finishing college or bootcamps.</p>
+        </details>
+        <details>
+          <summary>How soon will I hear back?</summary>
+          <p>Typically within 48 hours after submitting your form.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <h2>What happens next</h2>
+      <p class="lead">We keep the process clear and friendly.</p>
+      <div class="timeline">
+        <div class="timeline-item"><div class="dot">1</div><div><strong>Review</strong><br/>We check your details and portfolio.</div></div>
+        <div class="timeline-item"><div class="dot">2</div><div><strong>Interview</strong><br/>A short call to learn about your goals.</div></div>
+        <div class="timeline-item"><div class="dot">3</div><div><strong>Offer</strong><br/>We send next steps and start date.</div></div>
+      </div>
+      <div class="stat-grid" style="margin-top:16px;">
+        <div class="stat-card"><strong>48h</strong><span>Average response time</span></div>
+        <div class="stat-card"><strong>1</strong><span>Interview stage</span></div>
+        <div class="stat-card"><strong>7d</strong><span>Typical hire time</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 Hot Beans Web • careers@hotbeansweb.com</p>
+      <div class="footer-links">
+        <a href="jobs.html">Jobs</a>
+        <a href="apply.html">Apply</a>
+        <a href="courses.html">Courses</a>
+      </div>
+      <a class="back-to-top" href="#main">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>
